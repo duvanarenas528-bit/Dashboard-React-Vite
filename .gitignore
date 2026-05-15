@@ -1,3 +1,6 @@
 node_modules
 .env
 backend/backend/*.json
+node_modules
+dist
+backend/backend/dashboard-bigquery-496400-dd4a3daa226d.json
